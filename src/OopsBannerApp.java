@@ -1,12 +1,5 @@
 public class OopsBannerApp {
-     public static void main(String[] args){
-        System.out.println(String.join(" " ,"   ***   ","   ***   "," ******  ","   *****"));
-        System.out.println(String.join(" "," **   ** "," **   ** ","**    ** "," **      "));
-        System.out.println(String.join(" ","**     **","**     **","**    ** ","**       "));
-        System.out.println(String.join(" ","**     **","**     **","******   ","   ***   "));
-        System.out.println(String.join(" ","**     **","**     **","**       ","      ** "));
-        System.out.println(String.join(" "," **   ** "," **   ** ","**       ","**     **"));
-        System.out.println(String.join(" ","   ***   ","   ***   ","**       "," *****   "));
+    public static void main(String[] args){
         String [] line = new String[7];
         line[0]=(String.join(" " ,"   ***   ","   ***   ","******   ","  ***** "));
         line[1]=(String.join(" "," **   ** "," **   ** ","**    ** ","**       "));
