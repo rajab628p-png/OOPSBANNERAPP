@@ -1,15 +1,50 @@
 public class OopsBannerApp {
+    public static String [] getOPattern(){
+        return new String []{"   ***    ",	
+                             " **   **  ",
+                             "**     ** ",	
+                             "**     ** ",	
+                             "**     ** ",	
+                             " **   **  ",	
+                             "   ***    "
+                            };
+    }
+    public static String [] getPPattern(){
+        return new String []{"******   ",
+                             "**    ** ",
+                             "**    ** ",
+                             "******   ",
+                             "**       ",
+                             "**       ",
+                             "**       "
+                            };
+    }
+    public static String [] getSPattern(){
+        return new String []{
+            "  ***** ",
+            "**       ",
+            " **      ",
+            "   ***   ",
+            "      ** ",
+            "       **",
+            "  *****  "
+
+        };
+    }
+
     public static void main(String[] args){
-        String [] line = new String[7];
-        line[0]=(String.join(" " ,"   ***   ","   ***   ","******   ","  ***** "));
-        line[1]=(String.join(" "," **   ** "," **   ** ","**    ** ","**       "));
-        line[2]=(String.join(" ","**     **","**     **","**    ** "," **      "));
-        line[3]=(String.join(" ","**     **","**     **","******   ","   ***   "));
-        line[4]=(String.join(" ","**     **","**     **","**       ","      ** "));
-        line[5]=(String.join(" "," **   ** "," **   ** ","**       ","**     **"));
-        line[6]=(String.join(" ","   ***   ","   ***   ","**       ","  *****  "));
-        for(int i=0;i<7;i++){
-            System.out.println(line[i]);
+        System.out.println(String.join(" " ,"   ***   ","   ***   "," ******  ","   *****"));
+        System.out.println(String.join(" "," **   ** "," **   ** ","**    ** "," **      "));
+        System.out.println(String.join(" ","**     **","**     **","**    ** ","**       "));
+        System.out.println(String.join(" ","**     **","**     **","******   ","   ***   "));
+        System.out.println(String.join(" ","**     **","**     **","**       ","      ** "));
+        System.out.println(String.join(" "," **   ** "," **   ** ","**       ","**     **"));
+        System.out.println(String.join(" ","   ***   ","   ***   ","**       "," *****   "));
+        String [] oPattern = getOPattern();
+        String [] pPattern = getPPattern();
+        String [] sPattern = getSPattern();
+        for(int i=0;i<oPattern.length;i++){
+            System.out.println(oPattern[i]+""+oPattern[i]+""+pPattern[i]+""+sPattern[i]);
         }
     }
 }
